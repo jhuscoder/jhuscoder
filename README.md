@@ -1,4 +1,4 @@
-# Hi, I'm jhuscoder 👋
+# Hi, I'm Emmanuel (aka Jhuscoder) 👋
 
 **Application Developer** focused on building reliable **Financial Technology**, backend APIs, and cross-platform mobile apps. I turn complex payment workflows and business operations into clean, scalable software.
 
